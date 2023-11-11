@@ -7,9 +7,9 @@ Nossa documentação será divida em:
 - [1. Motivação](#1-motivação)
 - [2. Objetivos](#2-Objetivos)
 - [3. Funcionalidades](#3-Funcionalidades)
-- [4. Conclusão](#4-Autores)
-- [5. Autores](#4-Autores)
-- [6. Referências Bibliográficas](#4-Autores)
+- [4. Conclusão](#4-Conclusão)
+- [5. Autores](#5-Autores)
+- [6. Referências Bibliográficas](#6-Referências-Bibliográficas)
 
 ## 1. Motivação
 According the to World Health Organization (WHO), climate change stands as the most urgent emergency of our time, threatening particularly the food security of the population. Climate changes, especially global warming, contributes to increased concentrations of greenhouse gasses in the atmosphere. Such a surge elevates temperatures and disrupts traditional rainfall patterns, consequently fostering more favorable conditions for the proliferation of pests, fungi, and diseases. This, in turn, poses challenges to large-scale agricultural production. 
