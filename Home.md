@@ -31,4 +31,5 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 ## 6. Referências Bibliográficas
 Monteiro, J. A. (2011). Vindima e qualidade da uva. Disponível em: https://ainfo.cnptia.embrapa.br/digital/bitstream/item/36328/1/MONTEIRO-Vindima-v4n30p15-2011.pdf
-Autor não especificado. Uma jornada pelos contrastes do Brasil - Capítulo 12. Disponível em: https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/livros/livros/201201_livro_uma_jornada_pelos_contrastes_do_brasil_cap12.pdf
+
+Uma jornada pelos contrastes do Brasil - Capítulo 12. Disponível em: https://portalantigo.ipea.gov.br/agencia/images/stories/PDFs/livros/livros/201201_livro_uma_jornada_pelos_contrastes_do_brasil_cap12.pdf
