@@ -19,9 +19,6 @@ Considering the previously presented motivation, our goal in the data analysis i
 Furthermore, we aim to emphasize how this data can be utilized by countries heavily reliant on agriculture to recognize their vulnerability to the impacts of climate change. This involves an assessment of how such changes can impact public health. Based on this analysis, our goal is to guide the need for implementing new supportive policies and restructuring commercial strategies, offering a more sustainable and resilient approach to environmental changes.
 
 ## 3. Features
-
-Sure, let's break down the functionalities of your code in a more informal tone:
-
 Reading Data:
 The code starts by reading two CSV files, one containing annual surface temperature changes and the other with info on pesticide use.
 
@@ -41,9 +38,6 @@ Cleaning and Treating Temperature Data:
 There's this other function called clean_columns_temperature that was mentioned, but it seems like it took a coffee break and didn't make it to the code party. It was probably intended to do something with the temperature data.
 Main Execution Condition:
 The script makes sure the main() function throws the main event only if the script is the star of the show.
-
-Syntax Oopsie:
-There's a small syntax oopsie in the main condition. It should be double underscores "__" instead of single ones "_".
 
 ## 4. Authors
 - [Helena Espinosa Maia](https://www.linkedin.com/in/helena-maia-409211257/)
