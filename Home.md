@@ -27,7 +27,10 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 ## 4. Conclusão
 
 ## 5. Autores
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+- [Helena Espinosa Maia](https://www.linkedin.com/in/helena-maia-409211257/)
+- [Isadora Ferreira Guerra](https://www.linkedin.com/in/isadora-ferreira-guerra-648b25239/)
+- [João Pedro Friedrich Pfeifer](https://www.linkedin.com/in/joao-pedro-friedrich-pfeifer-0ab88416b/)
+- [Lucas Tabelli Berr](https://www.linkedin.com/in/lucasberr/)
 
 ## 6. Referências Bibliográficas
 Monteiro, J. A. (2011). Vindima e qualidade da uva. Disponível em: https://ainfo.cnptia.embrapa.br/digital/bitstream/item/36328/1/MONTEIRO-Vindima-v4n30p15-2011.pdf
